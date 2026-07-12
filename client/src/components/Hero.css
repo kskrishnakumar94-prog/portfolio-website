@@ -1,0 +1,132 @@
+.hero {
+  padding-top: 88px;
+}
+
+.hero__inner {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 56px;
+  align-items: center;
+}
+
+.hero__title {
+  font-size: clamp(2rem, 4.2vw, 3.1rem);
+  margin: 20px 0 20px;
+}
+
+.hero__title-accent {
+  color: var(--signal);
+}
+
+.hero__sub {
+  color: var(--slate);
+  max-width: 46ch;
+  font-size: 1.05rem;
+}
+
+.hero__cta {
+  display: flex;
+  gap: 14px;
+  margin-top: 32px;
+}
+
+.btn {
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  padding: 12px 22px;
+  border-radius: var(--radius);
+  border: 1px solid transparent;
+  display: inline-block;
+  transition: transform 0.15s ease, background 0.15s ease, border-color 0.15s ease;
+}
+
+.btn--primary {
+  background: var(--signal);
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.btn--primary:hover {
+  transform: translateY(-2px);
+}
+
+.btn--ghost {
+  border-color: var(--border);
+  color: var(--paper);
+}
+
+.btn--ghost:hover {
+  border-color: var(--signal);
+}
+
+.terminal {
+  background: var(--ink-raised);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 24px 60px -20px rgba(0, 0, 0, 0.6);
+  min-height: 220px;
+}
+
+.terminal__bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 14px;
+  border-bottom: 1px solid var(--border);
+}
+
+.terminal__dot {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+}
+
+.terminal__title {
+  margin-left: 10px;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--slate);
+}
+
+.terminal__body {
+  padding: 20px;
+  font-family: var(--font-mono);
+  font-size: 0.9rem;
+}
+
+.terminal__line {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 8px;
+  min-height: 1.4em;
+}
+
+.terminal__prompt {
+  color: var(--signal);
+  flex-shrink: 0;
+}
+
+.terminal__prompt.is-output {
+  color: var(--slate);
+}
+
+.terminal__cursor {
+  display: inline-block;
+  width: 8px;
+  height: 1em;
+  background: var(--signal);
+  animation: blink 1s step-end infinite;
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+@media (max-width: 860px) {
+  .hero__inner {
+    grid-template-columns: 1fr;
+  }
+}
