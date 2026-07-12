@@ -14,6 +14,26 @@ const projects = [
       'A system for managing day-to-day restaurant operations — handling menu items, orders, and billing in one place.',
     link: 'https://github.com/kskrishnakumar94-prog/restaurant-management.git',
   },
+  {
+    id: 2,
+    slug: 'volume',
+    title: 'Volume — CS50 Problem Set',
+    year: '2026',
+    stack: ['C'],
+    summary:
+      'A CS50 exercise: a command-line program that scales the volume of a WAV audio file by directly reading and rewriting its raw binary sample data.',
+    link: 'https://github.com/me50/kskrishnakumar94-prog.git',
+  },
+  {
+    id: 3,
+    slug: 'readability',
+    title: 'Readability — CS50 Problem Set',
+    year: '2026',
+    stack: ['C'],
+    summary:
+      'A CS50 exercise: a program that estimates the U.S. grade level needed to understand a piece of text, using the Coleman-Liau readability formula.',
+    link: 'https://github.com/me50/kskrishnakumar94-prog.git',
+  },
 ];
 
 router.get('/', (req, res) => {

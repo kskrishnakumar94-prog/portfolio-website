@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Portfolio — Full Stack
 
 A portfolio website with a React (Vite) frontend and an Express backend that serves project
@@ -62,3 +63,6 @@ The Vite dev server proxies `/api/*` to `http://localhost:5000`, so both must be
 If using Gmail for `SMTP_USER`/`SMTP_PASS`, use an **App Password** (requires 2FA enabled on
 the Google account), not your regular password.
 "# portfolio-website" 
+=======
+# portfolio-website
+>>>>>>> 661ad0d5398195d6713308e53335082968c2c036
