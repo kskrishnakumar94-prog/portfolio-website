@@ -40,7 +40,6 @@ async function fetchReposFromGitHub() {
   const projects = repos
     .filter((repo) => !repo.fork)
     .filter((repo) => !EXCLUDED_REPOS.includes(repo.name.toLowerCase()))
-    .filter((repo) => repo.size > 0)
     .map((repo) => ({
       id: repo.id,
       slug: repo.name,
